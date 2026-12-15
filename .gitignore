@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets and local config
+.env
+.env.*
+
+# Runtime data (may contain customer photos and claim numbers): never publish
+historial.db
+*.db
+estado/
+*.log
+_Resultados/
+
+# Images used for testing
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.tif
+*.tiff
+*.bmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
